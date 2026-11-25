@@ -8,6 +8,7 @@
 | 3 | Функции, указатели и составные типы | [lesson-03](lesson-03) |
 | 5 | Ошибки в сервисе уведомлений | [lesson-05](lesson-05) |
 | 7 | Unit-тестирование | [lesson-07](lesson-07) |
+| 8 | HTTP-сервер | [lesson-08](lesson-08) |
 
 ## Как проверить
 
@@ -16,4 +17,5 @@
 (cd lesson-03 && go test ./...)
 (cd lesson-05 && go test ./...)
 (cd lesson-07 && go test ./homework/...)
+(cd lesson-08 && go test ./...)
 ```
