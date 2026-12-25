@@ -1,0 +1,6 @@
+.git
+.env
+.env.*
+coverage.*
+bin/
+.DS_Store
